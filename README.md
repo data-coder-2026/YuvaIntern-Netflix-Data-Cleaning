@@ -124,3 +124,105 @@ Data Cleaning | Data Preprocessing | Python | Pandas | NumPy | Data Validation |
 This project provided practical experience in handling real-world data quality issues. It strengthened my understanding of data preprocessing and demonstrated how raw datasets can be transformed into reliable, analysis-ready data.
 
 Completed as part of the YuvaIntern Week 1 Internship Task.
+
+
+# YuvaIntern – Week 2: Netflix Data Analysis Using Formulas
+
+## Project Overview
+
+This project was completed as part of the Week 2 Data Analytics Internship at YuvaIntern. The objective was to analyze the Netflix Movies and TV Shows dataset using spreadsheet formulas and Pivot Tables.
+
+## Dataset Information
+
+> Dataset: Netflix Movies and TV Shows
+
+> Total Records: 6,234
+
+> Total Columns: 12
+
+> Platform: Google Sheets
+
+## Tools Used
+
+> Google Sheets
+
+> Microsoft Excel (.xlsx)
+
+## Tasks Performed
+
+### 1. Formula-Based Analysis
+
+Applied 11 formulas to calculate important statistics:
+
+> COUNTA
+
+> COUNTIF
+
+> AVERAGE
+
+> MIN
+
+> MAX
+
+> SUM
+
+> SUMIF
+
+> XLOOKUP
+
+> Percentage calculations
+
+## 2. Pivot Table Analysis
+
+Created two Pivot Tables:
+
+> Movies vs TV Shows distribution
+
+> Number of titles by release year
+
+## Key Findings
+
+> Total Titles: 6,234
+
+> Movies: 4,265
+
+> TV Shows: 1,969
+
+> Movies Percentage: 68.40%
+
+> TV Shows Percentage: 31.60%
+
+> Average Release Year: 2013.36
+
+> Oldest Release Year: 1925
+
+> Latest Release Year: 2020
+
+## Project Files
+
+YuvaIntern_Week2_Netflix_Data_Analysis.xlsx – Excel analysis file
+
+YuvaIntern_Week2_Netflix_Data_Analysis_Report.docx – Detailed project report
+
+## Skills Learned
+
+> Spreadsheet formulas
+
+> Data analysis
+
+> Pivot Table creation
+
+> Data interpretation
+
+> Analytical reporting
+
+## Conclusion
+
+This project helped develop practical data analysis skills by using spreadsheet formulas and Pivot Tables to identify meaningful insights from the Netflix dataset.
+
+### Internship: YuvaIntern
+### Project: Week 2 – Analyse with Formulas
+### Status: Completed
+
+
+
