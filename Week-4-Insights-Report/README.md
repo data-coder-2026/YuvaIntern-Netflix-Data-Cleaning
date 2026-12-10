@@ -53,3 +53,7 @@ This project focuses on analyzing the Netflix Movies and TV Shows dataset using 
 ## Project Files
 
 The detailed Week 4 Insights Report and Excel Dashboard are part of this project.
+
+## Excel Dashboard 
+
+[View Netflix Dashboard] (https://docs.google.com/spreadsheets/d/1wbc9eJRplZnHN7v82VdcTssYrG_5vhLW/edit?usp=sharing&ouid=103469937233546497393&rtpof=true&sd=true )
